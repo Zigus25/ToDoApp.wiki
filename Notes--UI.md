@@ -1,5 +1,5 @@
 # Single Note
-Function takes dataclass 'Note'
+Function takes dataclass 'Note' and display the label of it
 ```Kotlin
 fun SingleNote(
     note: Note,
@@ -8,6 +8,7 @@ fun SingleNote(
 ```
 
 # Note list
+Function take users notes from db and display it as individual Single Note
 ```Kotlin
 fun NoteList
 ```
@@ -29,12 +30,17 @@ LazyVerticalStaggeredGrid(
 ```
 
 # Note add/edit
+Adding and editing user note.
 ```Kotlin
 fun NoteAdding(
     navController: NavController<Destinations>,
     noteP: Note?
 )
 ```
+## Usage
+After clicked 
+* Single Note
+* Button of adding in NoteList
 If Note is passed then it can be edit else crate new note
 ```Kotlin 
 var note by remember {
